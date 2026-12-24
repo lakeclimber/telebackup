@@ -1,0 +1,21 @@
+# Real archive data must never enter this repository.
+*.zip
+*.7z
+*.7z.*
+*.json
+*.tar
+*.gz
+*.rar
+*.db
+*.sqlite*
+*.env
+*.pem
+*.key
+*.jpg
+*.jpeg
+*.png
+*.mp4
+.DS_Store
+
+__pycache__/
+*.pyc
