@@ -68,3 +68,8 @@ On Windows use `py -3` if needed. Manifest filenames are basenames, so make sepa
 - [GitHub Pages deployment](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 Platform references checked 24 December 2026. Publish only the educational files using main /docs as a GitHub Pages source.
+
+## Homepage and topics
+
+- **Live demo / homepage:** https://lakeclimber.github.io/telebackup/
+- **Suggested repository topics:** `telegram`, `backup`, `cloud-storage`, `android`, `instagram-backup`, `github-pages`, `python`
